@@ -2,7 +2,7 @@
 
 A text-based hacking game built to learn Python conditions by actually using them.
 
-Every mechanic in the game — buying tools, running missions, evading detection — is driven by a different condition pattern: if/elif/else, nested checks, guard clauses, ternary operators, boolean logic, walrus operator, and more.
+Every mechanic in the game — buying tools, running missions, managing heat, saving progress — is driven by a different condition pattern.
 
 ## Run it
 
@@ -19,8 +19,14 @@ python3 hacker.py
 - Compound booleans with and/or/not (success calculation)
 - Short-circuit evaluation (detection system)
 - Walrus operator := (assign + check)
+- match/case structural pattern matching (encounter system)
 - all()/any() (win condition)
-- State machines with conditions (game loop)
+- @property with conditions (computed player status)
+- Class + classmethod (Player state management)
+- JSON save/load with validation (file I/O conditions)
+- Fuzzy matching with list comprehensions (tool shop input)
+- Heat decay with multi-threshold conditions (graduated warnings)
+- Mission chains with unlock prerequisites
 
 ## How to actually learn from this
 
